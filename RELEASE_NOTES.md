@@ -7,11 +7,20 @@
 Newest first. Each `## vX.Y` section becomes a GitHub release (zip + Setup.exe)
 and is shipped inside the package as DIALARK\DIALARK.RLN.
 
+## v0.2 (2026-12-21) North American English
+
+Changed
+- All text now uses North American English spelling: settings
+  screen, DIALARK.MSG option prompts, in-game screens, install guide,
+  release notes and source comments (color, center, behavior...).
+- No gameplay or option changes. Upgrading keeps your settings,
+  levels and high scores (the installer merges DIALARK.MSG as usual).
+
 ## v0.1 (2026-12-21) First release
 
 New
 - Brick Storm, a real-time ANSI brick-breaker door for The Major BBS v10:
-  paddle, ball, 16 original levels, coloured, steel, titan, wall and
+  paddle, ball, 16 original levels, colored, steel, titan, wall and
   bomb bricks.
 - Nine power-up capsules: Wide paddle, Slow ball, Glue, Multi-ball,
   Zappers, Extra paddle, Fireball, and the bad Narrow and Fast.
