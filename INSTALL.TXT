@@ -1,4 +1,4 @@
-DIALARK  Brick Storm for The Major BBS v10           Install Guide  v0.2
+DIALARK  Brick Storm for The Major BBS v10           Install Guide  v0.3
 =========================================================================
 
 Brick Storm is a real-time ANSI brick-breaker game: keep the ball in
@@ -15,7 +15,7 @@ WHAT YOU NEED
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALARK-v0.2-Setup.exe.
+2. Double-click DIALARK-v0.3-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.  The installer will
@@ -28,7 +28,7 @@ OPTION A: INSTALLER (easiest)
 
 OPTION B: ZIP
 1. Shut the BBS down completely.
-2. Unzip DIALARK-v0.2.zip into C:\BBSV10, keeping folders.
+2. Unzip DIALARK-v0.3.zip into C:\BBSV10, keeping folders.
 3. Add the Menu Tree page as in step 4 above, and start the BBS.
 
 WHAT GETS INSTALLED
@@ -45,7 +45,7 @@ Created by the module:
     DIALARK.HSC   high scores         DIALARK.CFG  settings screen values
 
 CHECK IT LOADED
-The audit trail shows "ARK MODULE LOADED  DIALARK v0.2, levels ...".
+The audit trail shows "ARK MODULE LOADED  DIALARK v0.3, levels ...".
 "ARK OLD DIALARK.MSG" means the DIALARK.MSG in C:\BBSV10 is not the one
 from this release: the module stays off (it never crashes the BBS);
 install again.
