@@ -1,14 +1,14 @@
 {
   "name": "DIALARK",
   "description": "Brick Storm: a real-time ANSI brick-breaker game with power-ups and high scores",
-  "version": "0.4.1",
-  "tag": "DIALARK-v0.4.1",
-  "published": "2026-12-24",
-  "setup": "https://github.com/Dialsoft/dialark-releases/releases/download/DIALARK-v0.4.1/DIALARK-v0.4.1-Setup.exe",
-  "setup_size": 353210,
-  "zip": "https://github.com/Dialsoft/dialark-releases/releases/download/DIALARK-v0.4.1/DIALARK-v0.4.1.zip",
-  "zip_size": 84303,
-  "release": "https://github.com/Dialsoft/dialark-releases/releases/tag/DIALARK-v0.4.1",
+  "version": "0.5.1",
+  "tag": "DIALARK-v0.5.1",
+  "published": "2026-12-25",
+  "setup": "https://github.com/Dialsoft/dialark-releases/releases/download/DIALARK-v0.5.1/DIALARK-v0.5.1-Setup.exe",
+  "setup_size": 363799,
+  "zip": "https://github.com/Dialsoft/dialark-releases/releases/download/DIALARK-v0.5.1/DIALARK-v0.5.1.zip",
+  "zip_size": 97081,
+  "release": "https://github.com/Dialsoft/dialark-releases/releases/tag/DIALARK-v0.5.1",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialark-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialark-releases/main/INSTALL.TXT"
 }
