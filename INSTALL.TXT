@@ -1,4 +1,4 @@
-DIALARK  Brick Storm for The Major BBS v10           Install Guide  v0.3
+DIALARK  Brick Storm for The Major BBS v10           Install Guide  v0.4.1
 =========================================================================
 
 Brick Storm is a real-time ANSI brick-breaker game: keep the ball in
@@ -8,14 +8,15 @@ options.  By Marc (Dialsoft) and Claude (Anthropic AI).
 
 WHAT YOU NEED
 - The Major BBS v10 (default folder C:\BBSV10).
-- Nothing else.  DIALARK installs no runtimes and no registry entries.
+- Nothing else.  DIALARK installs no runtimes.  Setup adds one entry to
+  Windows Settings > Apps, so you can uninstall it there.
 - Callers need ANSI turned on (any ANSI-BBS terminal: SyncTERM, NetRunner,
   DialComm, mTelnet, RIPterm...).  RIP callers play in the ANSI text
   screen.  80x24 screen.
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALARK-v0.3-Setup.exe.
+2. Double-click DIALARK-v0.4.1-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.  The installer will
@@ -28,7 +29,7 @@ OPTION A: INSTALLER (easiest)
 
 OPTION B: ZIP
 1. Shut the BBS down completely.
-2. Unzip DIALARK-v0.3.zip into C:\BBSV10, keeping folders.
+2. Unzip DIALARK-v0.4.zip into C:\BBSV10, keeping folders.
 3. Add the Menu Tree page as in step 4 above, and start the BBS.
 
 WHAT GETS INSTALLED
@@ -45,7 +46,7 @@ Created by the module:
     DIALARK.HSC   high scores         DIALARK.CFG  settings screen values
 
 CHECK IT LOADED
-The audit trail shows "ARK MODULE LOADED  DIALARK v0.3, levels ...".
+The audit trail shows "ARK MODULE LOADED  DIALARK v0.4.1, levels ...".
 "ARK OLD DIALARK.MSG" means the DIALARK.MSG in C:\BBSV10 is not the one
 from this release: the module stays off (it never crashes the BBS);
 install again.
